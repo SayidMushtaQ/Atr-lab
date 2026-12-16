@@ -115,7 +115,7 @@ df["ATR_14"] = calculate_atr(
 )
 
 # Check the data after adding ATR
-print('After adding ATR: ', df.head())
+print('After adding ATR: ', df.head(20))
 
 
 # ---------------------------------------------------------
