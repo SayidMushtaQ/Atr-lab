@@ -164,3 +164,10 @@ fig.update_layout(
 
 # Display the chart in the browser or notebook
 fig.show()
+
+
+
+
+# Save the full final data to a CSV file
+df.to_csv("NHPC_ATR_data.csv")
+print("File saved successfully!")
