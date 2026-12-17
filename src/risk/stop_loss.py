@@ -50,6 +50,15 @@ def calculate_stop_loss(
 
 # Example: short trade, entry 500, ATR 30, multiplier 3
 # stop-loss = 500 + (30 * 3) = 590
-st1 = calculate_stop_loss(500,30,3,side='short')
+st1_short = calculate_stop_loss(500,30,3,side='short')
+st2_short = calculate_stop_loss(500,30,2,side='short')
 
-print(st1)   # Output: 590
+st3_long = calculate_stop_loss(500,30,3)
+st2_long = calculate_stop_loss(500,30,2)
+
+
+print(st1_short)   # Output: 590
+print(st2_short)
+
+print(st3_long)
+print(st2_long)
